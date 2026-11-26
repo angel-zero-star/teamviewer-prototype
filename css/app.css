@@ -1,0 +1,10 @@
+/* Tokens */
+:root {
+  --bg: #ffffff;
+  --fg: #111111;
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { background: var(--bg); color: var(--fg); font-family: var(--font); }
