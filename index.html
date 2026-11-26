@@ -4,10 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Remote Support Prototype</title>
-  <link rel="stylesheet" href="css/app.css?v=1">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/app.css?v=20">
 </head>
 <body>
-  <main id="app"></main>
-  <script src="js/app.js?v=1"></script>
+  <main class="stage">
+    <section class="desk desk--supporter" data-role="supporter" aria-label="Desktop of the supporter">
+      <div class="ui screen screen--supporter" data-ui></div>
+      <span class="role">Supporter</span>
+    </section>
+    <section class="desk desk--customer" data-role="customer" aria-label="Desktop of the person who needs help">
+      <div class="ui screen screen--customer" data-ui></div>
+      <span class="role">Needs help</span>
+    </section>
+  </main>
+  <script src="js/app.js?v=20"></script>
+  <script src="js/demo.js?v=20"></script>
 </body>
 </html>
